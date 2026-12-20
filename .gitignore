@@ -1,0 +1,8 @@
+/transfer-fare
+/transfer-fare.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/
